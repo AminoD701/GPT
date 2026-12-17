@@ -1,9 +1,9 @@
 {
   "source": "packet_20942",
-  "fetchedAt": "2026-12-17T14:55:29.975Z",
-  "opensAt": "2026-12-17T18:49:52.000Z",
-  "closesAt": "2026-12-17T19:04:52.000Z",
-  "nextOpensAt": "2026-12-19T07:04:52.000Z",
-  "updatedAt": "2026-12-17T14:50:58.882Z",
+  "fetchedAt": "2026-12-17T19:33:08.461Z",
+  "opensAt": "2026-12-19T07:04:52.000Z",
+  "closesAt": "2026-12-19T07:19:52.000Z",
+  "nextOpensAt": "2026-12-20T19:19:52.000Z",
+  "updatedAt": "2026-12-17T19:21:20.396Z",
   "nextIsPrediction": true
 }
